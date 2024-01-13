@@ -1,8 +1,6 @@
-# Custom Styles
-
 The appearance of Jitendex can be customized via short snippets of CSS.
 
-## Yomitan
+# Yomitan
 
 To add custom styles to Yomitan, open the extension's settings page. 
 
