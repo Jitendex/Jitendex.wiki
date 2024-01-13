@@ -56,6 +56,6 @@ span[data-sc-content="example-keyword"] {
 ```
 
 </td>
-     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
+     <td><img width='400px' alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
   </tr>
 </table>
