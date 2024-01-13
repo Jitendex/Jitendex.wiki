@@ -35,7 +35,7 @@ li[data-sc-content="example-sentence-b"] {
 
 # Highlighting the Example Keyword
 
-Example sentences within an entry for a word will naturally contain a usage of that word. By default, this usage is highlighted with a red wavy line. This highlight serves two purposes:
+Example sentences within an entry for a word will naturally contain a usage of that word. By default, this usage is highlighted with a red wavy line. This highlight serves two purposes.
 
 1. It allows the reader to easily locate the word within the sentence and to examine its surrounding context.
 2. Sometimes the same word is used more than once within a sentence and with different meanings. In these cases, only the usage of the word with the relevant meaning is highlighted.
@@ -45,8 +45,17 @@ Example sentences within an entry for a word will naturally contain a usage of t
      <td>Some users do not like the red wavy line because it reminds them of the spelling error markings used in word processing software.</td>
      <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/4f9f8afd-8cd7-4e0c-ba6a-d64b88bbe5cf'/></td>
   </tr>
+     <td>
+
+```css
+/* Highlight example keywords using Bold and Underline */
+span[data-sc-content="example-keyword"] {
+  font-weight: bold !important;
+  text-decoration: underline !important;
+}
+```
+
+</td>
+     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
+  </tr>
 </table>
-
-
-
-![wavy]()
