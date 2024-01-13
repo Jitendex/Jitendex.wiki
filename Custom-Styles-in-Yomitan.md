@@ -45,7 +45,7 @@ Example sentences within an entry for a word will naturally contain a usage of t
 <table>
   <tr>
      <td>Some users do not like the red wavy line because it reminds them of the spelling error markings used in word processing software.</td>
-     <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/4f9f8afd-8cd7-4e0c-ba6a-d64b88bbe5cf'/></td>
+     <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/4f9f8afd-8cd7-4e0c-ba6a-d64b88bbe5cf' width='500'/></td>
   </tr>
   <tr>
      <td>
@@ -59,6 +59,6 @@ span[data-sc-content="example-keyword"] {
 ```
     
 </td>
-     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
+     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f' width='500'/></td>
   </tr>
 </table>
