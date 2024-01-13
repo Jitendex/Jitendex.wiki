@@ -4,12 +4,12 @@ To add custom styles to Yomitan, open the extension's settings page.
 
 <table>
   <tr>
-     <td>Scroll down to the "Popup Appearance" section and click the "Configure custom CSS..." button.</td>
      <td><img alt='Screenshot of the "Configure custom CSS..." button in the Yomitan settings page' src='https://github.com/stephenmk/Jitendex/assets/8003332/d3013057-2324-4b49-a9e2-00f9b20f7cb7'/></td>
+     <td>Scroll down to the "Popup Appearance" section and click the "Configure custom CSS..." button.</td>
   </tr>
   <tr>
-     <td>Paste the custom style text into the "Popup CSS" textbox.</td>
      <td><img alt='Screenshot of the CSS textbox' src='https://github.com/stephenmk/Jitendex/assets/8003332/4dbf13c2-62ec-4922-9e45-f24a02fd16e9'/></td>
+     <td>Paste the custom style text into the "Popup CSS" textbox.</td>
   </tr>
 </table>
 
@@ -42,9 +42,10 @@ Example sentences within an entry for a word will naturally contain a usage of t
 
 <table>
   <tr>
-     <td>Some users do not like the red wavy line because it reminds them of the spelling error markings used in word processing software.</td>
      <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/4f9f8afd-8cd7-4e0c-ba6a-d64b88bbe5cf'/></td>
+     <td>Some users do not like the red wavy line because it reminds them of the spelling error markings used in word processing software.</td>
   </tr>
+     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
      <td>
 
 ```css
@@ -56,6 +57,5 @@ span[data-sc-content="example-keyword"] {
 ```
 
 </td>
-     <td><img width=400 alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
   </tr>
 </table>
