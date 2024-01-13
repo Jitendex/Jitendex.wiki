@@ -7,11 +7,11 @@ To add custom styles to Yomitan, open the extension's settings page.
 <table>
   <tr>
      <td>Scroll down to the "Popup Appearance" section and click the "Configure custom CSS..." button.</td>
-     <td><img alt='Screenshot of the "Configure custom CSS..." button in the Yomitan settings page' src='https://github.com/stephenmk/Jitendex/assets/8003332/d3013057-2324-4b49-a9e2-00f9b20f7cb7'/></td>
+     <td><img alt='Screenshot of the "Configure custom CSS..." button in the Yomitan settings page' src='https://github.com/stephenmk/Jitendex/assets/8003332/8c55719c-95af-4afa-8193-ad1950ccada4'/></td>
   </tr>
   <tr>
      <td>Paste the custom style text into the "Popup CSS" textbox.</td>
-     <td><img alt='Screenshot of the CSS textbox' src='https://github.com/stephenmk/Jitendex/assets/8003332/4dbf13c2-62ec-4922-9e45-f24a02fd16e9'/></td>
+     <td><img alt='Screenshot of the CSS textbox' src='https://github.com/stephenmk/Jitendex/assets/8003332/20703eea-63cf-4ba4-af4f-e3930f6a6899'/></td>
   </tr>
 </table>
 
@@ -45,7 +45,7 @@ Example sentences within an entry for a word will naturally contain a usage of t
 <table>
   <tr>
      <td>Some users do not like the red wavy line because it reminds them<br>of the spelling error markings used in word processing software.</td>
-     <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/4f9f8afd-8cd7-4e0c-ba6a-d64b88bbe5cf' width='500'/></td>
+     <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/d05e1ce1-9d09-4c3a-9dce-38c7e4489992'/></td>
   </tr>
   <tr>
      <td>
@@ -59,6 +59,21 @@ span[data-sc-content="example-keyword"] {
 ```
     
 </td>
-     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f' width='500'/></td>
+     <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
+  </tr>
+  <tr>
+     <td>
+
+```css
+/* Highlight example keywords using color and shadow */
+span[data-sc-content="example-keyword"] {
+  color: darkorange !important;
+  text-shadow: 0.5px 0.5px 0.5px black !important;
+  text-decoration: none !important;
+}
+```
+    
+</td>
+     <td><img alt='Screenshot of the orange keyword with text shadow' src='https://github.com/stephenmk/Jitendex/assets/8003332/866f7f13-a53d-40f4-810d-7fda494a6118'/></td>
   </tr>
 </table>
