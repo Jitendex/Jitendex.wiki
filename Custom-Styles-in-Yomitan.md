@@ -77,3 +77,22 @@ span[data-sc-content="example-keyword"] {
      <td><img alt='Screenshot of the orange keyword with text shadow' src='https://github.com/stephenmk/Jitendex/assets/8003332/866f7f13-a53d-40f4-810d-7fda494a6118'/></td>
   </tr>
 </table>
+
+# Hiding Database Links
+
+<table>
+  <tr>
+     <td>Hyperlinks to the online database records for a given Jitendex entry are included at the bottom of every entry.</td>
+     <td><img alt='Screenshot of a the database hyperlinks at the bottom of a Jitendex entry' src='https://github.com/stephenmk/Jitendex/assets/8003332/3af2d869-8235-40bc-9883-7a8984bc3f6f'/></td>
+  </tr>
+</table>
+
+This information can be hidden if you do not want to see it.
+
+
+```css
+/* Hide database links in Jitendex */
+div[data-sc-content="attribution"] {
+  display: none;
+}
+```
