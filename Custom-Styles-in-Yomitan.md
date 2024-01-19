@@ -17,7 +17,7 @@ To add custom styles to Yomitan, open the extension's settings page.
 
 # Hiding Example Sentences
 
-If for some reason you do not want to see the example sentences, you can easily hide them with CSS.
+If for any reason you do not want to see the example sentences, you can easily hide them with CSS.
 
 ```css
 /* Hide Japanese example sentences in Jitendex and their English translations */
@@ -82,17 +82,36 @@ span[data-sc-content="example-keyword"] {
 
 <table>
   <tr>
-     <td>Hyperlinks to the online database records for a given Jitendex entry are included at the bottom of every entry.</td>
-     <td><img alt='Screenshot of a the database hyperlinks at the bottom of a Jitendex entry' src='https://github.com/stephenmk/Jitendex/assets/8003332/3af2d869-8235-40bc-9883-7a8984bc3f6f'/></td>
-  </tr>
-</table>
-
-This information can be hidden if you do not want to see it.
+     <td>Hyperlinks to the online database records for a given Jitendex<br>entry are included at the bottom of every entry.<br><br>They can be hidden with CSS if you do not want to see them.<br><br>
 
 
 ```css
-/* Hide database links in Jitendex */
+/* Hide source database links in Jitendex */
 div[data-sc-content="attribution"] {
   display: none;
 }
 ```
+</td>
+     <td><img alt='Screenshot of a the database hyperlinks at the bottom of a Jitendex entry' src='https://github.com/stephenmk/Jitendex/assets/8003332/3af2d869-8235-40bc-9883-7a8984bc3f6f'/></td>
+  </tr>
+</table>
+
+
+# Hiding Lists of Forms
+
+<table>
+  <tr>
+     <td>If you use Yomitan's "Group related terms" mode for grouping<br>search results, then lists of forms will appear above an entry.<br><br>Jitendex also displays this information at the bottom of entries.<br>The following CSS can be used to hide the bottom list.<br><br>
+
+```css
+/* Hide lists of forms in Jitendex */
+[data-sc-content="forms"]:has(ul) {
+  display: none;
+}
+```
+</td>
+     <td><img alt='Screenshot of the entry for コンピュータ in Jitendex which displays the list of forms twice' src='https://github.com/stephenmk/Jitendex/assets/8003332/54a9b8e9-7b02-4573-85e1-6a90963c8e5b'/></td>
+  </tr>
+</table>
+
+
