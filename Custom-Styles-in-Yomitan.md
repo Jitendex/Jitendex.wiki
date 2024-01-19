@@ -6,7 +6,7 @@ To add custom styles to Yomitan, open the extension's settings page.
 
 <table>
   <tr>
-     <td>Scroll down to the "Popup Appearance" section and click the "Configure custom CSS..." button.</td>
+     <td width="50%">Scroll down to the "Popup Appearance" section and click the "Configure custom CSS..." button.</td>
      <td><img alt='Screenshot of the "Configure custom CSS..." button in the Yomitan settings page' src='https://github.com/stephenmk/Jitendex/assets/8003332/8c55719c-95af-4afa-8193-ad1950ccada4'/></td>
   </tr>
   <tr>
@@ -44,7 +44,7 @@ Example sentences within an entry for a word will naturally contain a usage of t
 
 <table>
   <tr>
-     <td>Some users do not like the red wavy line because it reminds them<br>of the spelling error markings used in word processing software.</td>
+     <td width="50%">Some users do not like the red wavy line because it reminds them<br>of the spelling error markings used in word processing software.</td>
      <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/d05e1ce1-9d09-4c3a-9dce-38c7e4489992'/></td>
   </tr>
   <tr>
@@ -82,7 +82,7 @@ span[data-sc-content="example-keyword"] {
 
 <table>
   <tr>
-     <td>Hyperlinks to the online database records for a given Jitendex entry are included at the bottom of every entry.<br><br>They can be hidden with CSS if you do not want to see them.<br><br>
+     <td width="50%">Hyperlinks to the online database records for a given Jitendex entry are included at the bottom of every entry.<br><br>They can be hidden with CSS if you do not want to see them.<br><br>
 
 
 ```css
@@ -101,7 +101,7 @@ div[data-sc-content="attribution"] {
 
 <table>
   <tr>
-     <td>If you use Yomitan's "Group related terms" mode for grouping search results, then lists of forms will appear above an entry.<br><br>Jitendex also displays this information at the bottom of entries. The following CSS can be used to hide the bottom list.<br><br>
+     <td width="50%">If you use Yomitan's "Group related terms" mode for grouping search results, then lists of forms will appear above an entry.<br><br>Jitendex also displays this information at the bottom of entries. The following CSS can be used to hide the bottom list.<br><br>
 
 ```css
 /* Hide lists of forms in Jitendex */
