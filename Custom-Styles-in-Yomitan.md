@@ -82,7 +82,7 @@ span[data-sc-content="example-keyword"] {
 
 <table>
   <tr>
-     <td>Hyperlinks to the online database records for a given Jitendex<br>entry are included at the bottom of every entry.<br><br>They can be hidden with CSS if you do not want to see them.<br><br>
+     <td>Hyperlinks to the online database records for a given Jitendex entry are included at the bottom of every entry.<br><br>They can be hidden with CSS if you do not want to see them.<br><br>
 
 
 ```css
@@ -101,7 +101,7 @@ div[data-sc-content="attribution"] {
 
 <table>
   <tr>
-     <td>If you use Yomitan's "Group related terms" mode for grouping<br>search results, then lists of forms will appear above an entry.<br><br>Jitendex also displays this information at the bottom of entries.<br>The following CSS can be used to hide the bottom list.<br><br>
+     <td>If you use Yomitan's "Group related terms" mode for grouping search results, then lists of forms will appear above an entry.<br><br>Jitendex also displays this information at the bottom of entries. The following CSS can be used to hide the bottom list.<br><br>
 
 ```css
 /* Hide lists of forms in Jitendex */
