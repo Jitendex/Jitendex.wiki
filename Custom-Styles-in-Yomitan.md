@@ -44,11 +44,11 @@ Example sentences within an entry for a word will naturally contain a usage of t
 
 <table>
   <tr>
-     <td width="50%">Some users do not like the red wavy line because it reminds them<br>of the spelling error markings used in word processing software.</td>
+     <td width="50%">Some users do not like the red wavy line because it reminds them of the spelling error markings used in word processing software.</td>
      <td><img alt='Screenshot of the red wavy keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/d05e1ce1-9d09-4c3a-9dce-38c7e4489992'/></td>
   </tr>
   <tr>
-     <td>
+     <td width="50%">
 
 ```css
 /* Highlight example keywords using Bold and Underline */
@@ -62,7 +62,7 @@ span[data-sc-content="example-keyword"] {
      <td><img alt='Screenshot of the bold and underlined keyword highlight' src='https://github.com/stephenmk/Jitendex/assets/8003332/f9c68429-0f26-4031-ba9f-cb216285af3f'/></td>
   </tr>
   <tr>
-     <td>
+     <td width="50%">
 
 ```css
 /* Highlight example keywords using color and shadow */
@@ -72,7 +72,6 @@ span[data-sc-content="example-keyword"] {
   text-decoration: none !important;
 }
 ```
-    
 </td>
      <td><img alt='Screenshot of the orange keyword with text shadow' src='https://github.com/stephenmk/Jitendex/assets/8003332/866f7f13-a53d-40f4-810d-7fda494a6118'/></td>
   </tr>
