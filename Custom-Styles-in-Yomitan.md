@@ -26,15 +26,6 @@ li[data-sc-content|="example-sentence"] {
 }
 ```
 
-Alternatively, you may also keep the Japanese example sentences visible and only hide their English translations.
-
-```css
-/* Hide only the English translations of the example sentences in Jitendex */
-li[data-sc-content="example-sentence-b"] {
-  display: none;
-}
-```
-
 # Highlighting the Example Keyword
 
 Example sentences within an entry for a word will naturally contain a usage of that word. By default, this usage is highlighted with a red wavy line. This highlight serves two purposes.
