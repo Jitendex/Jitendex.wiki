@@ -28,6 +28,9 @@ li[data-sc-content|="example-sentence"] {
 
 # Highlighting the Example Keyword
 
+> [!NOTE]  
+> As of 2024/01/22, this section is a little outdated. Future versions of Jitendex will use [red emphasis dots](https://github.com/stephenmk/Jitendex/issues/66#issuecomment-1912998748) to highlight example sentence keywords. In order to properly implement this feature, I need to wait for a [new version of Yomitan](https://github.com/themoeway/yomitan/pull/556) to be released. I will update this section with the finalized instructions after it is available.
+
 Example sentences within an entry for a word will naturally contain a usage of that word. By default, this usage is highlighted with a red wavy line. This highlight serves two purposes.
 
 1. It allows the reader to easily locate the word within the sentence and to examine its surrounding context.
