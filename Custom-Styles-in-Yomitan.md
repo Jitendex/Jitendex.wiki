@@ -21,7 +21,7 @@ If for any reason you do not want to see the example sentences, you can easily h
 
 ```css
 /* Hide Japanese example sentences in Jitendex and their English translations */
-li[data-sc-content|="example-sentence"] {
+[data-sc-content|="example-sentence"] {
   display: none;
 }
 ```
