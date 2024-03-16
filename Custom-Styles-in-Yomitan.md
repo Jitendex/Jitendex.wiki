@@ -80,7 +80,7 @@ span[data-sc-content="example-keyword"] {
 
 ```css
 /* Hide source database links in Jitendex */
-div[data-sc-content="attribution"] {
+[data-sc-content|="attribution"] {
   display: none;
 }
 ```
